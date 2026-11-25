@@ -1,0 +1,14 @@
+# Runtime environment used for the ECLAIR statevector calculations.
+# Run this command from the eclair-qchem project root:
+#   python -m pip install -r requirements.txt
+
+numpy==2.5.4
+qiskit==2.4.2
+qiskit-nature==0.7.2
+ffsim==0.0.84
+pyscf==2.14.0
+scipy==1.18.1
+pytest==9.2.0
+
+# Install the local src/eclair package without embedding a machine-specific path.
+-e .

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "dataset_id": "h6_ring_phi015_nodf",
+  "num_field_points": 76,
+  "field_axis": 0,
+  "scan_parameter": "theta_degrees",
+  "plot_coordinate": "theta_degrees",
+  "num_electrons": [
+    3,
+    3
+  ],
+  "num_spatial_orbitals": 6,
+  "frozen_core_orbitals": [],
+  "observable_name": "kinetic_orbital_angular_momentum_theta",
+  "observable_names": [
+    "kinetic_orbital_angular_momentum_x",
+    "kinetic_orbital_angular_momentum_y",
+    "kinetic_orbital_angular_momentum_z",
+    "kinetic_orbital_angular_momentum_theta"
+  ],
+  "integral_conventions": {
+    "one_body_basis": "MO",
+    "two_body_basis": "MO",
+    "two_body_notation": "physicist",
+    "kinetic_angular_momentum_basis": "MO"
+  },
+  "units": {
+    "theta_degrees": "degree",
+    "magnetic_field_vectors": "atomic_unit",
+    "e_theta": "dimensionless",
+    "one_body_integrals": "hartree",
+    "two_body_integrals": "hartree",
+    "nuclear_repulsion_energy": "hartree",
+    "rhf_total_energy": "hartree",
+    "kinetic_orbital_angular_momentum_x": "hbar",
+    "kinetic_orbital_angular_momentum_y": "hbar",
+    "kinetic_orbital_angular_momentum_z": "hbar",
+    "kinetic_orbital_angular_momentum_theta": "hbar",
+    "mo_coefficients": "dimensionless"
+  }
+}

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eclair-qchem"
+version = "0.1.0a0"
+description = "Complex-parameterized UCCSD and VQE for externally supplied electronic-structure data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "qiskit>=1.2",
+    "qiskit-nature>=0.7",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+ffsim = [
+    "ffsim>=0.0.83",
+]
+hardware = [
+    "qiskit-ibm-runtime>=0.30",
+]
+test = [
+    "pytest>=8",
+    "pytest-cov>=5",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+eclair = ["py.typed"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+

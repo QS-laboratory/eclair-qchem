@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "dataset_id": "bh_magnetic_field_v3",
+  "num_field_points": 23,
+  "field_axis": 0,
+  "magnetic_field_component_for_plot": "y",
+  "num_electrons": [
+    3,
+    3
+  ],
+  "frozen_core_orbitals": [
+    0
+  ],
+  "observable_name": "kinetic_orbital_angular_momentum_y",
+  "integral_conventions": {
+    "one_body_basis": "MO",
+    "two_body_basis": "MO",
+    "two_body_notation": "physicist",
+    "kinetic_angular_momentum_basis": "MO"
+  },
+  "units": {
+    "magnetic_field_vectors": "atomic_unit",
+    "one_body_integrals": "hartree",
+    "two_body_integrals": "hartree",
+    "nuclear_repulsion_energy": "hartree",
+    "kinetic_orbital_angular_momentum_y": "hbar"
+  }
+}

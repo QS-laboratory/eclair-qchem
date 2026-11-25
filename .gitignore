@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.venv/
+examples/output_archive
+examples/output/bh_magnetic_field/polar/*.pdf
+examples/output/h6_ring_magnetic_field/visualize
+examples/output/h6_ring_magnetic_field/archive
+examples/output/h6_ring_magnetic_field/logs_ffsim_bfgs_ad
+reference_data/h6_ring_magnetic_field/metadata_prev.json
+
+# sh除外
+*.sh
+
+AGENTS.md
+CODEX_NOTES.md
+CHANGELOG.md
+STRUCTURE.md
