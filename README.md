@@ -2,8 +2,6 @@
 
 *Exact circuit implementation of complex-parameterized fermionic excitations.*
 <br>
-*Elegant Circuits Let Algorithms Improve Robustness:)*
-<br>
 <br>
 
 ## Overview
