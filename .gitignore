@@ -14,6 +14,11 @@ examples/output/h6_ring_magnetic_field/archive
 examples/output/h6_ring_magnetic_field/logs_ffsim_bfgs_ad
 reference_data/h6_ring_magnetic_field/metadata_prev.json
 
+examples/output/h6_ring_magnetic_field/original_vqe/polar/h6_ring_magnetic_field_polar.csv
+examples/output/h6_ring_magnetic_field/res_vqe_ang_mo_diff_fci.pdf
+examples/output/h6_ring_magnetic_field/res_vqe_energy_diff_fci_60_66deg.pdf
+examples/output/h6_ring_magnetic_field/res_vqe_energy_diff_fci.pdf
+
 # sh除外
 *.sh
 
