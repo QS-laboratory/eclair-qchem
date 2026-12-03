@@ -63,7 +63,10 @@ See the linked README files for execution instructions and data descriptions.
 
 ## Citation
 
-TBD
+If you use ECLAIR, please cite the following paper:
+
+Moeko Harada et al., "Exact and Efficient Quantum Circuits for Complex-Parameterized Fermionic Excitations",
+[https://arxiv.org/abs/2612.03554](https://doi.org/10.48550/arXiv.2612.03554)
 <br>
 <br>
 
